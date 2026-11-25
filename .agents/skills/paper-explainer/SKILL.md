@@ -17,7 +17,7 @@ Turn one paper into a printable A4 LaTeX/PDF explainer for a specific reader. Th
    - **Does not know**: fields and concepts that need a primer.
    - **Context**: why they read it (course, project, thesis), and directories or documents with more context.
    
-   Also confirm language and output location (default: next to the paper PDF as `<paper name> - Explainer.pdf`). Wait for the answer. Done when every question has an answer or an accepted default.
+   Also confirm language and output location (default: next to the paper PDF as `<slug>-explainer.pdf`, where `<slug>` is the paper name in lowercase ASCII with words joined by hyphens and no spaces, e.g. `attention-is-all-you-need-explainer.pdf`). Wait for the answer. Done when every question has an answer or an accepted default.
 
 3. **Read the context.** Read every directory and document the user named, enough to know what the reader's project needs from this paper. Done when you can write the "why this matters for you" section without guessing.
 
