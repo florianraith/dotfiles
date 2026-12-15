@@ -9,3 +9,9 @@
 .codex/skills/.system
 
 **/.claude/settings.local.json
+
+# Private skills, symlinked from ~/Work/projects/private-skills
+/.agents/skills/anki-*
+/.agents/skills/kit-slide-visuals
+/.claude/skills/anki-*
+/.codex/skills/anki-*
